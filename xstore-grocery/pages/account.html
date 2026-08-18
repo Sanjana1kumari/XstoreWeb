@@ -1,0 +1,63 @@
+<!doctype html>
+<html><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Account — XStore Grocery</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container mainhead">
+            <a class="logo" href="../index.html">X<span>Store</span></a>
+            <a class="btn" href="shop.html">Shop Now</a>
+        </div>
+    </header>
+
+    <div class="page-title">
+        <div class="container">
+            <h1>My Account</h1>
+            <p>Sign in or create your grocery account.</p>
+        </div>
+    </div>
+
+    <main class="section">
+        <div class="container form-grid">
+            <form class="card" onsubmit="event.preventDefault();alert('Demo login successful')">
+                <h2>Login</h2>
+                <label class="field">
+                    <span>Email</span>
+                    <input type="email" required>
+                </label>
+                <label class="field" style="margin-top:12px">
+                    <span>Password</span>
+                    <input type="password" required>
+                </label>
+                <button class="btn" style="margin-top:18px">Login</button>
+            </form>
+
+            <form class="card" onsubmit="event.preventDefault();alert('Demo account created')">
+                <h2>Register</h2>
+                <label class="field">
+                    <span>Name</span>
+                    <input required>
+                </label>
+                <label class="field" style="margin-top:12px">
+                    <span>Email</span>
+                    <input type="email" required>
+                </label>
+                <label class="field" style="margin-top:12px">
+                    <span>Password</span>
+                    <input type="password" required>
+                </label>
+                <button class="btn" style="margin-top:18px">Create Account</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container copyright">
+            © 2026 XStore Grocery
+        </div>
+    </footer>
+</body>
+</html>

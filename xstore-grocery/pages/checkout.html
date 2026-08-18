@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Checkout — XStore Grocery</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="container">🔒 Secure Checkout</div>
+    </div>
+    <header>
+        <div class="container mainhead">
+            <a class="logo" href="../index.html">X<span>Store</span></a>
+            <a class="btn" href="cart.html">Back to Cart</a>
+        </div>
+    </header>
+    <div class="page-title">
+        <div class="container">
+            <h1>Checkout</h1>
+            <p>Complete your order securely.</p>
+        </div>
+    </div>
+    <main class="section">
+        <div class="container">
+            <div id="checkout-message"></div>
+            <form id="checkout-form" class="card">
+                <h2>Billing & Delivery Details</h2>
+                <div class="form-grid">
+                    <label class="field">
+                        <span>First Name</span>
+                        <input required>
+                    </label>
+                    <label class="field">
+                        <span>Last Name</span>
+                        <input required>
+                    </label>
+                    <label class="field full">
+                        <span>Address</span>
+                        <input required>
+                    </label>
+                    <label class="field">
+                        <span>City</span>
+                        <input required>
+                    </label>
+                    <label class="field">
+                        <span>PIN Code</span>
+                        <input required pattern="[0-9]{6}">
+                    </label>
+                    <label class="field">
+                        <span>Email</span>
+                        <input required type="email">
+                    </label>
+                    <label class="field">
+                        <span>Phone</span>
+                        <input required>
+                    </label>
+                    <label class="field full">
+                        <span>Payment Method</span>
+                        <select required>
+                            <option>UPI</option>
+                            <option>Credit / Debit Card</option>
+                            <option>Cash on Delivery</option>
+                        </select>
+                    </label>
+                    <label class="field full">
+                        <span>Order Notes</span>
+                        <textarea rows="4"></textarea>
+                    </label>
+                </div>
+                <button class="btn" style("margin-top:20px">Place Order</button)
+            </form >
+        </div >
+    </main >
+    <footer class="footer" >
+        <div class="container copyright" >
+            Demo checkout — no real payment is processed.
+        </div >
+    </footer >
+    <script src="../js/app.js"></script >
+</body >
+</html >
